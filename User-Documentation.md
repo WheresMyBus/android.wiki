@@ -122,7 +122,9 @@ In the future, we also plan to implement the following features:
 1. Click to submit a new alert on the home page of the app.
 2. Select which bus route or neighborhood about which you intend to provide information.
 3. Enter the information about your alert and submit.
--or-
+
+  **-or-**
+
 1. Select a forum after searching for one or viewing it in your list of favorites.
 2. Click to submit a new alert.
 3. Enter the information about your alert and submit.
