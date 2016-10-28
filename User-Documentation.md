@@ -1,3 +1,11 @@
+### Table of Contents
+1. [About](#about)
+2. [Features](#features)
+3. [Install](#install)
+4. [Run](#run)
+5. [Use](#use)
+6. [Report a Bug](#report-a-bug)
+
 # About
 
 Anyone who consistently rides King County Metro buses has experienced delays in bus arrival times. Other mobile apps mitigate these problems for riders by using bus location data to estimate and report when buses will actually arrive at stops. Yet, when unusual circumstances arise, these apps cannot always provide an accurate estimate of when a bus will arrive. Without this information, riders often become frustrated as they repeatedly check other apps and see the bus will reportedly arrive in ten minutes when it actually will not come until much later.
@@ -120,6 +128,9 @@ In the future, we also plan to implement the following features:
 
 # Report a Bug
 
-We use the issue tracker provided in our GitHub organization (link: ). 
+1. Open [the issue tracker](https://github.com/WheresMyBus/android/issues) provided in our GitHub organization.
+2. Click the button labeled "New issue".
+3. In the text box labeled "Title", enter a name for the bug that gives a general idea of the problem you wish to report.
+4. 
 
 View this resource for more information about how to write a helpful bug report: http://www.oracle.com/technetwork/articles/javase/bugreport-howto-135155.html. 
