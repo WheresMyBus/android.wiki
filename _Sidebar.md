@@ -5,7 +5,7 @@
   - [Run](User-Documentation#run)
   - [Use](User-Documentation#use)
   - [Report a Bug](User-Documentation#report-a-bug)
-- [Developer Documentation(Developer-Documentation)
+- [Developer Documentation](Developer-Documentation)
   - [How to Obtain](Developer-Documentation#how-to-obtain)
   - [Project Structure](Developer-Documentation#project-structure)
   - [How to Build](Developer-Documentation#how-to-build)
