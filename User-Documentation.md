@@ -2,21 +2,21 @@
 
 Anyone who consistently rides King County Metro buses has experienced delays in bus arrival times. Other mobile apps mitigate these problems for riders by using bus location data to estimate and report when buses will actually arrive at stops. Yet, when unusual circumstances arise, these apps cannot always provide an accurate estimate of when a bus will arrive. Without this information, riders often become frustrated as they repeatedly check other apps and see the bus will reportedly arrive in ten minutes when it actually will not come until much later.
 
-To alleviate this problem, we are creating an Android app called Where’s My Bus? to help riders of King County Metro buses find information about why their buses may be stalled in unusual circumstances. Riders can use our app to communicate with each other about issues with bus routes and any circumstances in a particular neighborhood of Seattle that might affect buses by:
+To alleviate this problem, we are creating an Android app called _Where’s My Bus?_ to help riders of King County Metro buses find information about why their buses may be stalled in unusual circumstances. Riders can use our app to communicate with each other about issues with bus routes and any circumstances in a particular neighborhood of Seattle that might affect buses by:
 
 - submitting information about issues they might have experienced on the bus,
 - viewing alerts submitted by other users to learn about problems,
 - and posting questions to which other users can respond through comments. 
 
-King County Metro can also use Where’s My Bus? to submit alerts for riders. With this information from Where’s My Bus?, riders can then determine if they should delay their plans or find an alternate means of transportation.
+King County Metro can also use _Where’s My Bus?_ to submit alerts for riders. With this information from _Where’s My Bus?_, riders can then determine if they should delay their plans or find an alternate means of transportation.
 
 No alternatives exist that allow riders to find information about problems with their buses in the way we do. King County Metro provides route alerts for users through their website as well as email and text subscriptions. Although these services provide accurate information directly from the source, the alerts tend to exclusively address reroutes and are only issued during the day on Mondays through Fridays. Moreover, people receiving texts or emails do not necessarily want this information whenever King County Metro sends out an alert, especially if they are not currently waiting for a bus, and people who do not usually take a certain route cannot receive these alerts because they did not sign up for the service ahead of time. Finally, these services do not allow riders to communicate with each other, which may be the easiest way for people to learn about problems. 
 
-Our app will allow riders to communicate with each other directly, look for information about their bus when they actually want it, and do all of this on an easy-to-use mobile app.
+_Where's My Bus?_ will allow riders to communicate with each other directly, look for information about their bus when they actually want it, and do all of this on an easy-to-use Android app.
 
 # Features
 
-Where’s My Bus? provides several useful features:
+_Where’s My Bus?_ provides several useful features:
 - Two search functions where users can look up a particular bus route or neighborhood by catalog or by a map view
   - A star button for users to star their favorite routes and neighborhoods to access the ones they often visit more quickly
 
