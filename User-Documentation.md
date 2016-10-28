@@ -22,6 +22,8 @@ No alternatives exist that allow riders to find information about problems with 
 
 _Where's My Bus?_ will allow riders to communicate with each other directly, look for information about their bus when they actually want it, and do all of this on an easy-to-use Android app.
 
+[Back to Top](#table-of-contents)
+
 # Features
 
 _Where’s My Bus?_ provides several useful features:
@@ -78,13 +80,19 @@ In the future, we also plan to implement the following features:
 - Maps of bus reroutes to inform users where their buses will travel during construction, major sporting events, and other circumstances
 - Identification of specific buses from a given route that are currently experiencing issues to provide more information about the potential source of delays
 
+[Back to Top](#table-of-contents)
+
 # Install	
 
 1.	
 
+[Back to Top](#table-of-contents)
+
 # Run
 
 1.
+
+[Back to Top](#table-of-contents)
 
 # Use
 
@@ -126,6 +134,8 @@ In the future, we also plan to implement the following features:
 ### To get more help with using our app:
 1. Click the help button on any screen to learn about our features and simple instructions for how to use them.
 
+[Back to Top](#table-of-contents)
+
 # Report a Bug
 
 1. Open [the issue tracker](https://github.com/WheresMyBus/android/issues) provided in our GitHub organization.
@@ -134,3 +144,5 @@ In the future, we also plan to implement the following features:
 4. 
 
 View this resource for more information about how to write a helpful bug report: http://www.oracle.com/technetwork/articles/javase/bugreport-howto-135155.html. 
+
+[Back to Top](#table-of-contents)
