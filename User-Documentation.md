@@ -143,8 +143,18 @@ In the future, we also plan to implement the following features:
 1. Open [the issue tracker](https://github.com/WheresMyBus/android/issues) provided in our GitHub organization.
 2. Click the button labeled "New issue".
 3. In the text box labeled "Title", enter a name for the bug that gives a general idea of the problem you wish to report.
-4. 
+4. In the text box labeled "Leave a comment", enter the following information:
+   - a short description of the problem
+   - the current version of our software you are using
+   - the previous version of the software in which the buggy behavior did not occur (if applicable)
+   - the severity of the bug
+   - the operating system and hardware you are using
+   - steps to reproduce the problem
+   - the expected result of these steps
+   - the actual result
+   - your first name
+   - your email address so we may contact you for more information if necessary
 
-View this resource for more information about how to write a helpful bug report: http://www.oracle.com/technetwork/articles/javase/bugreport-howto-135155.html. 
+View [this resource](http://www.oracle.com/technetwork/articles/javase/bugreport-howto-135155.html) for more information about how to write a helpful bug report. 
 
 [Back to Top](#table-of-contents)
