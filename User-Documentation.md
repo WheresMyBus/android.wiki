@@ -53,7 +53,7 @@ In the future, we also plan to implement the following features:
 # How to Run
 1. Open the app drawer on your phone
 2. Search for "Where's My Bus?"
-3. Click on it to open the app
+3. Click on the icon to open the app
 
 [Back to Top](#table-of-contents)
 
