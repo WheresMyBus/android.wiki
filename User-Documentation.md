@@ -1,10 +1,10 @@
 ### Table of Contents
-1. [About](#about)
-2. [Features](#features)
-3. [Install](#install)
-4. [Run](#run)
-5. [Use](#use)
-6. [Report a Bug](#report-a-bug)
+- [About](#about)
+- [Features](#features)
+- [Install](#install)
+- [Run](#run)
+- [Use](#use)
+- [Report a Bug](#report-a-bug)
 
 # About
 
