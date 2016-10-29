@@ -60,7 +60,7 @@ To build and test the software locally in a controlled environment, follow the i
 2. In another terminal, run `sudo run_tests.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, this will test building, connecting to the emulator, and will run our unit tests.
 
 ## Installing Dependencies for Ruby
-Install the necessary software by executing `sudo install_ruby.sh` in the `api` repository
+Install the necessary software by executing `sudo install_ruby.sh` in the `api` repository.
 Execute `source /etc/profile.d/rvm.sh` to enable the rvm command.
 
 ## Before Running or Testing with Ruby
