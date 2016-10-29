@@ -1,8 +1,7 @@
 ### Table of Contents
 - [How to Obtain](#how-to-obtain)
 - [Project Structure](#project-structure)
-- [How to Build](#how-to-build)
-- [How to Test](#how-to-test)
+- [How to Build](#how-to-build-and-test)
 - [How to Set Up an Automated Build](#how-to-set-up-an-automated-build)
 - [How to Release](#how-to-release)
 - [Bug Tracking](#bug-tracking)
@@ -25,10 +24,8 @@ The [Where's My Bus API](https://github.com/WheresMyBus/api) repository has thre
 
 [Back to Top](#table-of-contents)
 
-# How to Build and Test 
-
-Building and Testing on the UW CSE Linux VM
-===========================================
+# How to Build and Test
+To build and test the software locally in a controlled environment, follow the instructions below. We will be using the UW CSE Linux VM.
 
 Setting up the UW CSE Linux VM
 ------------------------------
@@ -74,15 +71,9 @@ To run either test suite, execute the command `rake` from the corresponding repo
 
 [Back to Top](#table-of-contents)
 
-# How to Test
+# How to Set Up an Automated Build
 
 We will be using [Travis CI](https://travis-ci.org/) for continuous integration testing of our project. Developers wishing to mimic our tests with Travis should be able to do so by simply using the same `.travis.yml` files found in our project directories and enabling their directory within Travis. This should be as simple as opening an account on travis-ci.org, syncing it with GitHub, and checking the copied directory on your profile.
-
-For testing on local machines, we will be using Android Studio to run tests of our front-end and standard rails commands to test the back-end. Those not using Android Studio should be able to test that part of the application with roughly the same scripts used in the `.travis.yml` file, but that could require them to do some of their own set up that is typically automated by Travis. Ruby tests will use rake, so they can run locally in the same way as on Travis so long as the rakefile remains the same.
-
-[Back to Top](#table-of-contents)
-
-# How to Set Up an Automated Build
 
 The automated daily build and test will be done on Travis using cron jobs. A description of how to set this up can be found [here](https://docs.travis-ci.com/user/cron-jobs/).
 
