@@ -12,9 +12,9 @@ Anyone who consistently rides King County Metro buses has experienced delays in 
 
 To alleviate this problem, we are creating an Android app called _Where’s My Bus?_ to help riders of King County Metro buses find information about why their buses may be stalled in unusual circumstances. Riders can use our app to communicate with each other about issues with bus routes and any circumstances in a particular neighborhood of Seattle that might affect buses by:
 
-- submitting information about issues they might have experienced on the bus,
-- viewing alerts submitted by other users to learn about problems,
-- and posting questions to which other users can respond through comments. 
+- submitting information about issues they might have experienced on the bus
+- viewing alerts submitted by other users to learn about problems
+- posting questions to which other users can respond through comments
 
 King County Metro can also use _Where’s My Bus?_ to submit alerts for riders. With this information from _Where’s My Bus?_, riders can then determine if they should delay their plans or find an alternate means of transportation.
 
