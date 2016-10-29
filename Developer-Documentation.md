@@ -36,7 +36,7 @@ Setting up the UW CSE Linux VM
 
 Installing the Android SDK in the VM
 ------------------------------------
-1. In the VM, download the Android command line tools for Linux from the url: https://developer.android.com/studio/index.html#downloads
+1. In the VM, download the Android command line tools for Linux from the url: https://developer.android.com/studio/index.html#downloads located under "Get just command line tools"
 2. Unzip the tools at a location of your choice by copying the zipped files to the chosen parent directory and running the command: `tar xvf [ZIPPED_FILENAME]`, make note of the path to the unzipped directory called `android-sdk-linux`.
 3. From the directory `android-sdk-linux/tools` run the command `android` to start up the Android SDK package manager. 
 4. Select the following packages: From 'Tools' - Android SDK Tools, Android SDK Platform-tools, Android SDK Build-tools (for all revisions starting with 24); From 'Android 7.0 (API 24)' - SDK Platform, ARM EABIv7a System Image; From 'Extras' - Android Support Repository]
