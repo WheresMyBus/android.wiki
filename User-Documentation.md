@@ -43,7 +43,10 @@ In the future, we also plan to implement the following features:
 [Back to Top](#table-of-contents)
 
 # How to Install	
-Download and open the .apk file from our most recent release on our releases page: https://github.com/WheresMyBus/android/releases
+1. Download the most recent `.apk` file from our [releases page](https://github.com/WheresMyBus/android/releases) onto your phone
+2. Go to the "Downloads" section
+3. Click on the `.apk` file
+4. Press the "Install" button and wait for it to finish installing
 
 [Back to Top](#table-of-contents)
 
