@@ -1,7 +1,7 @@
 ### Table of Contents
 - [How to Obtain](#how-to-obtain)
 - [Project Structure](#project-structure)
-- [How to Build](#how-to-build-and-test)
+- [How to Build and Test](#how-to-build-and-test)
 - [How to Set Up an Automated Build](#how-to-set-up-an-automated-build)
 - [How to Release](#how-to-release)
 - [Bug Tracking](#bug-tracking)
