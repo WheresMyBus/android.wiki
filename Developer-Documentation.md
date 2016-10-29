@@ -56,7 +56,7 @@ Running Android Tests
 
 Installing Dependencies for Ruby
 --------------------------------
-Install the necessary software by executing `install_ruby.sh` in the `api` repository
+Install the necessary software by executing `sudo install_ruby.sh` in the `api` repository
 
 Before Running or Testing with Ruby
 -----------------------------------
