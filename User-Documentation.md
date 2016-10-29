@@ -43,14 +43,12 @@ In the future, we also plan to implement the following features:
 [Back to Top](#table-of-contents)
 
 # How to Install	
-
-1.	
+Download and open the .apk file from our most recent release on our releases page: https://github.com/WheresMyBus/android/releases
 
 [Back to Top](#table-of-contents)
 
 # How to Run
-
-1.
+Select the application "Where's My Bus" from the app drawer.
 
 [Back to Top](#table-of-contents)
 
