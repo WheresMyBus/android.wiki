@@ -2,7 +2,7 @@
 - [How to Obtain](#how-to-obtain)
 - [Project Structure](#project-structure)
 - [How to Build and Test](#how-to-build-and-test)
-- [How to Set Up an Automated Build](#how-to-set-up-an-automated-build)
+- [How to Set Up an Automated Build/Test](#how-to-set-up-an-automated-build/test)
 - [How to Release](#how-to-release)
 - [Bug Tracking](#bug-tracking)
 
@@ -71,7 +71,7 @@ To run either test suite, execute the command `rake` from the corresponding repo
 
 [Back to Top](#table-of-contents)
 
-# How to Set Up an Automated Build
+# How to Set Up an Automated Build/Test
 
 We will be using [Travis CI](https://travis-ci.org/) for continuous integration testing of our project. Developers wishing to mimic our tests with Travis should be able to do so by simply using the same `.travis.yml` files found in our project directories and enabling their directory within Travis. This should be as simple as opening an account on travis-ci.org, syncing it with GitHub, and checking the copied directory on your profile.
 
