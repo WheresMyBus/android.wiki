@@ -11,7 +11,7 @@
 We have three main repositories for our project:
 - The [Android](https://github.com/WheresMyBus/android) repository for the front-end part of our app
 - The [OneBusAway API Wrapper](https://github.com/WheresMyBus/onebusaway) repository for interacting with the OneBusAway API
-- The [Where's My Bus API](https://github.com/WheresMyBus/api) repository for the back-end part of our app
+- The [Where's My Bus? API](https://github.com/WheresMyBus/api) repository for the back-end part of our app
 
 [Back to Top](#table-of-contents)
 
