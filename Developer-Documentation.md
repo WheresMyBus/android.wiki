@@ -61,6 +61,7 @@ To build and test the software locally in a controlled environment, follow the i
 
 ## Installing Dependencies for Ruby
 Install the necessary software by executing `sudo install_ruby.sh` in the `api` repository
+Execute `source /etc/profile.d/rvm.sh` to enable the rvm command.
 
 ## Before Running or Testing with Ruby
 Tell rvm to use version 2.2.4 of Ruby by running `rvm use 2.2.4`
