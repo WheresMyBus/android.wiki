@@ -1,10 +1,10 @@
 ### Table of Contents
 - [About](#about)
 - [Features](#features)
-- [Install](#install)
-- [Run](#run)
-- [Use](#use)
-- [Report a Bug](#report-a-bug)
+- [How to Install](#how-to-install)
+- [How to Run](#how-to-run)
+- [How to Use](#how-to-use)
+- [How to Report a Bug](#how-to-report-a-bug)
 
 # About
 
@@ -42,19 +42,19 @@ In the future, we also plan to implement the following features:
 
 [Back to Top](#table-of-contents)
 
-# Install	
+# How to Install	
 
 1.	
 
 [Back to Top](#table-of-contents)
 
-# Run
+# How to Run
 
 1.
 
 [Back to Top](#table-of-contents)
 
-# Use
+# How to Use
 
 ### To search for a forum:
 1. Decide whether you want to search for a bus route or a neighborhood.
@@ -98,7 +98,7 @@ In the future, we also plan to implement the following features:
 
 [Back to Top](#table-of-contents)
 
-# Report a Bug
+# How to Report a Bug
 
 1. Open [the issue tracker](https://github.com/WheresMyBus/android/issues) provided in our GitHub organization.
 2. Click the button labeled "New issue".
