@@ -45,7 +45,7 @@ Installing the Android SDK in the VM
 
 Building and Running the Android App
 ------------------------------------
-1. From the `android` repository, build the app by executing `build.sh [PATH_TO_ANDROID_SDK]`, for example: `build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
+1. From the `android` repository (https://github.com/WheresMyBus/android), build the app by executing `build.sh [PATH_TO_ANDROID_SDK]`, for example: `build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
 2. Run the Android emulator by executing `run_emulator.sh [PATH_TO_ANDROID_SDK]`
 3. In another terminal, install the app onto the running emulator by executing `install_apk.sh [PATH_TO_ANDROID_SDK]`. Allow the emulator to start-up before running this command.
 
@@ -64,7 +64,7 @@ Tell rvm to use version 2.2.4 of Ruby by running `rvm use 2.2.4`
 
 Building and Running the API
 ----------------------------
-Ruby scripts are converted into binary files at runtime, so no build step is necessary. From the `api` repository run the Rails server by executing the command `rails server`.
+Ruby scripts are converted into binary files at runtime, so no build step is necessary. From the `api` repository (https://github.com/WheresMyBus/api) run the Rails server by executing the command `rails server`.
 
 Testing the API and onebusaway Libraries
 ----------------------------------------
