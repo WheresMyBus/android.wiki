@@ -29,14 +29,14 @@ To build and test the software locally in a controlled environment, follow the i
 
 Setting up the UW CSE Linux VM
 ------------------------------
-1. Follow the instructions for installing  the VMWare player (Windows/Linux) or Fusion (OSX)at the url: `https://www.cs.washington.edu/lab/software/homeVMs/`
-2. The VMWare player can be found at: `http://www.vmware.com/products/player/playerpro-evaluation.html`
-3. Donwload and install the "Most Recent Linux VM" by following the instructions at the url: `https://www.cs.washington.edu/lab/software/homeVMs/linuxVM/`
+1. Follow the instructions for installing  the VMWare player (Windows/Linux) or Fusion (OSX)at the url: https://www.cs.washington.edu/lab/software/homeVMs/
+2. The VMWare player can be found at: http://www.vmware.com/products/player/playerpro-evaluation.html
+3. Donwload and install the "Most Recent Linux VM" by following the instructions at the url: https://www.cs.washington.edu/lab/software/homeVMs/linuxVM/
 4. Increase the available RAM to the UW CSE Linux VM image from 1 GB to at least 4 GB.
 
 Installing the Android SDK in the VM
 ------------------------------------
-1. In the VM, download the Android command line tools for Linux from the url: `https://developer.android.com/studio/index.html#downloads`
+1. In the VM, download the Android command line tools for Linux from the url: https://developer.android.com/studio/index.html#downloads
 2. Unzip the tools at a location of your choice by copying the zipped files to the chosen parent directory and running the command: `tar xvf [ZIPPED_FILENAME]`, make note of the path to the unzipped directory called `android-sdk-linux`.
 3. From the directory `android-sdk-linux/tools` run the command `android` to start up the Android SDK package manager. 
 4. Select the following packages: From 'Tools' - Android SDK Tools, Android SDK Platform-tools, Android SDK Build-tools (for all revisions starting with 24); From 'Android 7.0 (API 24)' - SDK Platform, ARM EABIv7a System Image; From 'Extras' - Android Support Repository]
