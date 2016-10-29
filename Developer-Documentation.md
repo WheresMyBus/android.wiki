@@ -32,7 +32,8 @@ Setting up the UW CSE Linux VM
 1. Follow the instructions for installing  the VMWare player (Windows/Linux) or Fusion (OSX)at the url: https://www.cs.washington.edu/lab/software/homeVMs/
 2. The VMWare (Windows/Linux) player can be found at: http://www.vmware.com/products/player/playerpro-evaluation.html (the url provided on the UW page is incorrect).
 3. Donwload and install the "Most Recent Linux VM" by following the instructions at the url: https://www.cs.washington.edu/lab/software/homeVMs/linuxVM/
-4. Increase the available RAM to the UW CSE Linux VM image from 1 GB to at least 4 GB.
+4. When the VM prompts you to update VMWare tools, choose yes.
+5. Increase the available RAM to the UW CSE Linux VM image from 1 GB to at least 4 GB.
 
 Installing the Android SDK in the VM
 ------------------------------------
