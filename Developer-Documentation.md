@@ -46,7 +46,7 @@ Building and Running the Android App
 ------------------------------------
 1. From the `android` repository, build the app by executing `build.sh [PATH_TO_ANDROID_SDK]`, for example: `build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
 2. Run the Android emulator by executing `run_emulator.sh [PATH_TO_ANDROID_SDK]`
-3. Install the app onto the emulator by executing `install_apk.sh [PATH_TO_ANDROID_SDK]`
+3. Install the app onto the running emulator by executing `install_apk.sh [PATH_TO_ANDROID_SDK]`. Allow the emulator to start-up before running this command.
 
 Running Android Tests
 ---------------------
