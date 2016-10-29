@@ -44,14 +44,16 @@ In the future, we also plan to implement the following features:
 
 # How to Install	
 1. Download the most recent `.apk` file from our [releases page](https://github.com/WheresMyBus/android/releases) onto your phone
-2. Go to the "Downloads" section
+2. Go to the "Downloads" section on your phone
 3. Click on the `.apk` file
-4. Press the "Install" button and wait for it to finish installing
+4. Press the "Install" button and wait for it to finish
 
 [Back to Top](#table-of-contents)
 
 # How to Run
-Select the application "Where's My Bus" from the app drawer.
+1. Open the app drawer on your phone
+2. Search for "Where's My Bus?"
+3. Click on it to open the app
 
 [Back to Top](#table-of-contents)
 
