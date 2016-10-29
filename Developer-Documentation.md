@@ -52,7 +52,7 @@ Building and Running the Android App
 Running Android Tests
 ---------------------
 1. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`
-2. In another terminal, run `run_tests.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, this will test building, connecting to the emulator, and will run our unit tests.
+2. In another terminal, run `sudo run_tests.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, this will test building, connecting to the emulator, and will run our unit tests.
 
 Installing Dependencies for Ruby
 --------------------------------
