@@ -31,7 +31,7 @@ Setting up the UW CSE Linux VM
 ------------------------------
 1. Follow [these](https://www.cs.washington.edu/lab/software/homeVMs/) instructions for installing VMWare Player (Windows/Linux) or VMWare Fusion (OSX).
 2. VMWare Player (Windows/Linux) can be downloaded [here](http://www.vmware.com/products/player/playerpro-evaluation.html) for free (the url provided on the UW page is incorrect).
-3. Download and install the "Most Recent Linux VM" by following the instructions [here](https://www.cs.washington.edu/lab/software/homeVMs/linuxVM/)
+3. Download and install the "Most Recent Linux VM" by following the instructions [here](https://www.cs.washington.edu/lab/software/homeVMs/linuxVM/).
 4. When the VM prompts you to update VMWare tools, select yes.
 5. Increase the available RAM to the UW CSE Linux VM image from 1GB to at least 4GB.
 
