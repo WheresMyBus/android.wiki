@@ -1,11 +1,11 @@
 ### Table of Contents
-1. [How to Obtain](#how-to-obtain)
-2. [Project Structure](#project-structure)
-3. [How to Build](#how-to-build)
-4. [How to Test](#how-to-test)
-5. [How to Set Up an Automated Build](#how-to-set-up-an-automated-build)
-6. [How to Release](#how-to-release)
-7. [Bug Tracking](#bug-tracking)
+- [How to Obtain](#how-to-obtain)
+- [Project Structure](#project-structure)
+- [How to Build](#how-to-build)
+- [How to Test](#how-to-test)
+- [How to Set Up an Automated Build](#how-to-set-up-an-automated-build)
+- [How to Release](#how-to-release)
+- [Bug Tracking](#bug-tracking)
 
 # How to Obtain
 
