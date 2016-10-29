@@ -45,8 +45,8 @@ Installing the Android SDK in the VM
 
 Building and Running the Android App
 ------------------------------------
-1. From the `android` repository (https://github.com/WheresMyBus/android), build the app by executing `build.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, for example: `build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
-2. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`
+1. From the `android` repository (https://github.com/WheresMyBus/android), build the app by executing `sudo build.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, for example: `sudo build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
+2. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Hit 'enter' when asked if you want to use custom hardware settings.
 3. In another terminal, install the app onto the running emulator by executing `install_apk.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Allow the emulator to start-up before running this command.
 
 Running Android Tests
