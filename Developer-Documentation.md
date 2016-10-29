@@ -27,47 +27,48 @@ The [Where's My Bus API](https://github.com/WheresMyBus/api) repository has thre
 # How to Build and Test
 To build and test the software locally in a controlled environment, follow the instructions below. We will be using the UW CSE Linux VM.
 
-Setting up the UW CSE Linux VM
-------------------------------
+## Setting up the UW CSE Linux VM
 1. Follow [these](https://www.cs.washington.edu/lab/software/homeVMs/) instructions for installing VMWare Player (Windows/Linux) or VMWare Fusion (OSX).
 2. VMWare Player (Windows/Linux) can be downloaded [here](http://www.vmware.com/products/player/playerpro-evaluation.html) for free (the url provided on the UW page is incorrect).
 3. Download and install the "Most Recent Linux VM" by following the instructions [here](https://www.cs.washington.edu/lab/software/homeVMs/linuxVM/).
 4. When the VM prompts you to update VMWare tools, select yes.
 5. Increase the available RAM to the UW CSE Linux VM image from 1GB to at least 4GB.
 
-Installing the Android SDK in the VM
-------------------------------------
+## Installing the Android SDK in the VM
 1. In the VM, download the Android command line tools for Linux from the url: https://developer.android.com/studio/index.html#downloads located under "Get just command line tools"
 2. Unzip the tools at a location of your choice by copying the zipped files to the chosen parent directory and running the command: `tar xvf [ZIPPED_FILENAME]`, make note of the path to the unzipped directory called `android-sdk-linux`.
 3. From the directory `android-sdk-linux/tools` run the command `android` to start up the Android SDK package manager. 
-4. Select the following packages: From 'Tools' - Android SDK Tools, Android SDK Platform-tools, Android SDK Build-tools (revision 25); From 'Android 7.0 (API 24)' - SDK Platform, ARM EABIv7a System Image; From 'Extras' - Android Support Repository
+4. Select the following packages:
+  - Tools 
+    - Android SDK Tools
+    - Android SDK Platform-tools
+    - Android SDK Build-tools (revision 25)
+  - Android 7.0 (API 24)
+    - SDK Platform
+    - ARM EABIv7a System Image
+  - Extras
+    - Android Support Repository
 5. Click 'Install packages', accept all licenses and click 'Install', allow several minutes for the process to complete.
 
-Building and Running the Android App
-------------------------------------
+## Building and Running the Android App
 1. From the `android` repository (https://github.com/WheresMyBus/android), build the app by executing `sudo build.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, for example: `sudo build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
 2. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Hit 'enter' when asked if you want to use custom hardware settings.
 3. In another terminal, install the app onto the running emulator by executing `install_apk.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Allow the emulator a few minutes to start up before executing this command.
 
-Running Android Tests
----------------------
+## Running Android Tests
 1. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`
 2. In another terminal, run `sudo run_tests.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, this will test building, connecting to the emulator, and will run our unit tests.
 
-Installing Dependencies for Ruby
---------------------------------
+## Installing Dependencies for Ruby
 Install the necessary software by executing `sudo install_ruby.sh` in the `api` repository
 
-Before Running or Testing with Ruby
------------------------------------
+## Before Running or Testing with Ruby
 Tell rvm to use version 2.2.4 of Ruby by running `rvm use 2.2.4`
 
-Building and Running the API
-----------------------------
+## Building and Running the API
 Ruby scripts are converted into binary files at runtime, so no build step is necessary. From the `api` repository (https://github.com/WheresMyBus/api) run the Rails server by executing the command `rails server`.
 
-Testing the API and onebusaway Libraries
-----------------------------------------
+## Testing the API and onebusaway Libraries
 To run either test suite, execute the command `rake` from the corresponding repositories.
 
 [Back to Top](#table-of-contents)
