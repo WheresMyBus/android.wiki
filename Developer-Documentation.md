@@ -73,7 +73,7 @@ To run either test suite, execute the command `rake` from the corresponding repo
 
 # How to Set Up an Automated Build/Test
 
-We will be using [Travis CI](https://travis-ci.org/) for continuous integration testing of our project. Developers wishing to mimic our tests with Travis should be able to do so by simply using the same `.travis.yml` files found in our project directories and enabling their directory within Travis. This should be as simple as opening an account on travis-ci.org, syncing it with GitHub, and checking the copied directory on your profile.
+We will be using [Travis CI](https://travis-ci.org/) for continuous integration testing of our project. Developers wishing to mimic our tests with Travis should be able to do so by having the same `.travis.yml` files found in our project directories in the same place in theirs and enabling their directories within Travis. This is as simple as opening an account on travis-ci.org, syncing it with GitHub, and checking the copied directory on your profile. If you do this, please change or delete the `notifications` section of those `.travis.yml` files first so that we do not get emailed. An explanation of how to configure those notifications yourself can be found [here](https://docs.travis-ci.com/user/notifications).
 
 The automated daily build and test will be done on Travis using cron jobs. A description of how to set this up can be found [here](https://docs.travis-ci.com/user/cron-jobs/).
 
