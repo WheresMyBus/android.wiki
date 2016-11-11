@@ -83,7 +83,8 @@ SRS | Decide what software tools we will use | Everyone | 10/11
 SRS | Pinpoint the major risks | Everyone | 9/29-9/30, 10/14
 SRS | Create website, GitHub repo, and mailing list | Daniel | 10/12
 
-
+Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+----------|--------------------------------|--------------------------------------|------------------
 Software Design Specification | Define the system architecture | Everyone (Nick and Dylan documented) | 10/18-10/20
 SDS | Assess and develop plans to mitigate the major risks | Everyone (Becky documented) | 10/18-10/21
 SDS | Determine a plan for testing | Dylan, Nick | 10/18-10/20
@@ -92,7 +93,8 @@ SDS | Install the software tools we plan to use | Everyone | 10/23
 SDS | Draft a schedule | Becky | 10/21
 SDS | Create UML Class and sequence diagrams, and System Architecture Diagram | David, Bryce, Daniel | 10/18-10/20
 
-
+Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+----------|--------------------------------|--------------------------------------|------------------
 Zero Feature Release | Create skeletal implementation of our code, including comments | Becky, Bryce, David | ?
 ZFS | Determine build instructions | Nick | ?
 ZFS | Write user documentation | Becky | ?
@@ -102,14 +104,18 @@ ZFS | Write system/integration tests | Bryce, Dylan, Nick | ?
 ZFS | Build home page for the app | Becky | ?
 ZFS | Set up the Heroku server and Travis | Daniel, Dylan | ?
 
-
+Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+----------|--------------------------------|--------------------------------------|------------------
 Beta Feature Release | ? | ? | ?
 
-
+Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+----------|--------------------------------|--------------------------------------|------------------
 Feature-Complete Release | ? | ? | ?
 
-
+Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+----------|--------------------------------|--------------------------------------|------------------
 Release Candidate | ? | ? | ?
 
-
+Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+----------|--------------------------------|--------------------------------------|------------------
 Final Release | Maintain SRS Schedule | Becky | 10/23-12/9
