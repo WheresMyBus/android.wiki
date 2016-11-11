@@ -5,6 +5,7 @@
 - [How to Set Up an Automated Build/Test](#how-to-set-up-an-automated-build/test)
 - [How to Release](#how-to-release)
 - [Bug Tracking](#bug-tracking)
+- [Design Patterns] (#design-patterns)
 
 # How to Obtain
 
