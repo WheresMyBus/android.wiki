@@ -24,3 +24,6 @@ There are several kinds of data: alerts, busses, bus routes, bus stops, and neig
 
 
 What follows are several diagrams demonstrating the system architecture.
+
+#UML Class Diagram
+[Imgur](http://i.imgur.com/yjbAeH1.png)
