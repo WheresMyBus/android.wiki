@@ -3,7 +3,7 @@ Becky Leslie (beleslie), Bryce Martz (bmartz), Daniel Houtsma (dhoutsma), David 
 ## Table of Contents
  - [Product Description](#product-description)
  - [Alternatives](#alternatives)
- - [Design Changes and Rationale)(#design-changes-and-rationale)
+ - [Design Changes and Rationale](#design-changes-and-rationale)
 
 #Product Description
 
