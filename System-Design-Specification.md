@@ -36,3 +36,40 @@ Larger Version: http://i.imgur.com/yjbAeH1.png
 ![UMLClassDiagram](http://i.imgur.com/iaultiu.png)
 ![UMLClassDiagram](http://i.imgur.com/hI63z5y.png)
 
+Design Patterns:
+Our design above uses the following software design patterns:
+We are using a Model-View-Controller design strategy to build our app as a whole.
+	See UML Class Diagram:
+		View: AlertDisplay, AlertCreate, HomeScreen, MapScreen, CatalogScreen
+		Controllers: OBAController, WMBController
+Model: Bus, BusStop, Alert, Route, Neighborhood, RouteAlert, NeighborhoodAlert,    Comment
+
+
+We will use the Singleton design for both our controllers, as it would not make sense to make multiple.
+	See source code: OBAController.java, WMDController.java
+
+
+Many of the classes of our Model are Wrappers, most notably a Route, which just wraps an int and String.
+	See source code: Route.java, Comment.java
+
+
+#Process
+
+
+Risk Assessment
+One of the main risks that may prevent us from building a functional app is being able to test it in the real world. Since we are including all the bus routes in King County, our app has a fairly large scope. This will make it difficult to simulate how it will actually be used by real people. It seems fairly likely that we will encounter this risk in our project. Fortunately though, it's impact will be relatively low because as long as the rest of our system is tested and working, there probably won't be that many scenarios that require large scale, real life testing. We have come to these conclusions based on the fact that there are dozens of bus routes in Seattle, each with multiple buses and a large amount of bus stops. So In order to address this problem, we figured we could either recruit a lot of people to actually go out and use our app, or just simulate the data instead.
+
+
+In addition to providing a forum for alerts about specific bus routes, we wanted to implement the same kind of forum for neighborhood alerts, where people could submit information about situations like construction that would affect all the routes in part of a given neighborhood. This feature poses the risk, though, of distinguishing neighborhoods. The location data to distinguish the perimeter of every neighborhood, even in Seattle alone, would consume a large amount of storage. Furthermore, outside of the city, the distinction between different neighborhoods within a town might be more ambiguous. Since neighborhoods are defined by uneven borders, the risk of the location data for each perimeter requiring a lot of storage space has a high likelihood of occurring. If our servers cannot store the data for each neighborhood in King County or even Seattle, the risk would have a medium impact on our project because we would not be able to implement the forum for neighborhood alerts, one of our main features described in the SRS. Seattle alone has 127 neighborhoods, each of which likely have a pretty complex boundary that would require a lot of data to encode. To reduce the impact of this risk, we have been researching ways to get this information from a different source so we don't have to store it ourselves. We can detect the problem by attempting to store the data ourselves and see if it is too large for our database. If this risk does end up happening, we will instead implement a feature to find alerts near the user. Although it wouldn't be as granular, it would still provide the user with similar functionality.
+
+
+As one of our stretch features, we wanted to parse information provided by King County Metro on their website and through their email and text alerts to post the information for users of our app. The major risk of this feature is that King County Metro might not submit alerts in a consistent format, which would prevent us from building a parser that could find the information we want to post. The likelihood of this happening would probably be medium to low and if it did, it would have a high impact. That is because if the format changes, our parser would be extracting gibberish which when posted, would be confusing to the users. Our estimate is based on us looking at a lot of the alert files King County Metro posts on their website and seeing that they all follow a pretty similar format. To reduce the likelihood of the risk happening, we could write a parsing test that verifies the format of an alert file, which is a PDF. We could then use the test to periodically check if all files currently posted on the King County Metro alerts page pass. For now, our mitigation plan would be to just fix the parser to work with whatever different format they change to. We could then try to work with them to see if they would be willing to submit the alerts in our app directly.
+
+
+Another risk we could potentially face is not finding out the optimal time for destroying our alerts. On one hand, if we keep the data for too long, it could be confusing to the user as they will see alerts for issues that have already been resolved. On the other hand, if we destroy it too early, we prevent the user from getting the information they're looking for. The chances of this problem occurring are relatively high. Different types of alerts will likely need to be active for different amounts of time and so it's hard to determine the optimal duration for all of them. This would have a medium impact as it could inconvenience the user a little bit, but it won't prevent the core features from working. Our estimates are based on the discussions we've had about the various types of issues that can affect busses and how long they would typically last. To reduce the likelihood of this risk, we'll do some research on the web for common problems that impact busses and how long they would be affected. We would also probably err on the side of caution and keep the alerts around for a little longer than we think because having the alert there and not needing it is better than needing an alert and it not being there. To see if this is actually a problem, we can check if users are complaining about whether alerts are lasting too long or not. For our mitigation plan, we could change our implementation to allow users to manually resolve alerts if they think the issue isn't applicable any more.
+
+
+One last risk would be not getting enough alerts from the users. Our service will rely extensively on crowd sourced alerts and if people aren’t posting enough of them, others won’t want to use our app because of that. This risk probably has a higher chance of occurring because we don’t have a budget for marketing and we will likely rely on word of mouth to get people to use it. And if this risk were to happen, it would have a very high impact, because without any users posting alerts, our app won’t be as useful as we intended. Our estimates for this risk come from the realization that we need a decent amount of people using the app to make it fully functional. To reduce both the likelihood and the impact of this risk, we will utilize other sources of alerts, from transit agencies for instance, so we are still able to provide value to our users. We can detect if there are any problems by monitoring usage statistics such as number of active users or alert postings. In the case where this risk does occur, we can attempt to market it on social media and other platforms in order to get some traction and then hopefully there will be enough people submitting alerts to draws other people in too.
+
+
+
