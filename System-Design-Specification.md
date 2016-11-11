@@ -73,6 +73,7 @@ One last risk would be not getting enough alerts from the users. Our service wil
 
 #Project Schedule
 Task | Major Milestone | Tasks to Achieve the Milestone | Length of Effort | Depends on Task
+-----|-----------------|--------------------------------|------------------|----------------
 1 | Software Requirements Specification | a) Identify the major features of our app
 b) Design UI diagrams
 c) Develop use cases
