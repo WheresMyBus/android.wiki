@@ -19,5 +19,5 @@ Our app will allow riders to communicate with each other directly, look for info
 
 
 
-#Design changes and rationale:
+#Design Changes and Rationale
 Added a snip about allowing users to comment on alerts. We originally intended this to be a part of the app, but forgot to mention it earlier in the process.
