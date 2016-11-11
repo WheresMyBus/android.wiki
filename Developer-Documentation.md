@@ -93,3 +93,19 @@ We will use GitHub Releases for releasing new versions of our software. Steps to
 Our list of outstanding and resolved bugs can be found [here](https://github.com/WheresMyBus/android/issues).
 
 [Back to Top](#table-of-contents)
+
+# Design Patterns:
+Our design above uses the following software design patterns:
+We are using a Model-View-Controller design strategy to build our app as a whole.
+	See UML Class Diagram:
+		View: AlertDisplay, AlertCreate, HomeScreen, MapScreen, CatalogScreen
+		Controllers: OBAController, WMBController
+Model: Bus, BusStop, Alert, Route, Neighborhood, RouteAlert, NeighborhoodAlert,    Comment
+
+We will use the Singleton design for both our controllers, as it would not make sense to make multiple.
+	See source code: OBAController.java, WMDController.java
+
+Many of the classes of our Model are Wrappers, most notably a Route, which just wraps an int and String.
+	See source code: Route.java, Comment.java
+
+[Back to Top](#table-of-contents)
