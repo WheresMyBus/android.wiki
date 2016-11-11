@@ -74,11 +74,5 @@ One last risk would be not getting enough alerts from the users. Our service wil
 #Project Schedule
 Task | Major Milestone | Tasks to Achieve the Milestone | Length of Effort | Depends on Task
 -----|-----------------|--------------------------------|------------------|----------------
-1 | Software Requirements Specification | a) Identify the major features of our app
-b) Design UI diagrams
-c) Develop use cases
-d) Decide what software tools we will use
-e) Draft a schedule for the project
-f) Pinpoint the major risks
-g) Create website, GitHub repo, and mailing list | 1 week | n/a
+1 | Software Requirements Specification | a) Identify the major features of our app b) Design UI diagrams c) Develop use cases d) Decide what software tools we will use e) Draft a schedule for the project f) Pinpoint the major risks g) Create website, GitHub repo, and mailing list | 1 week | n/a
 
