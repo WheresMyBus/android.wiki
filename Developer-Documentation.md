@@ -64,7 +64,7 @@ To build and test the software locally in a controlled environment, follow the i
 2. Execute `source /etc/profile.d/rvm.sh` to enable the rvm command.
 
 ## Before Running or Testing with Ruby
-Tell rvm to use version 2.2.4 of Ruby by running `rvm use 2.2.4`
+Add heroku to your PATH by executing `PATH=/usr/local/heroku/bin:$PATH`
 
 ## Building and Running the API
 Ruby scripts are converted into binary files at runtime, so no build step is necessary. From the `api` repository (https://github.com/WheresMyBus/api) run the Rails server by executing the command `rails server`.
