@@ -81,53 +81,60 @@ Another risk we could potentially face is not finding out the optimal time for d
 One last risk would be not getting enough alerts from the users. Our service will rely extensively on crowd sourced alerts and if people aren’t posting enough of them, others won’t want to use our app because of that. This risk probably has a higher chance of occurring because we don’t have a budget for marketing and we will likely rely on word of mouth to get people to use it. And if this risk were to happen, it would have a very high impact, because without any users posting alerts, our app won’t be as useful as we intended. Our estimates for this risk come from the realization that we need a decent amount of people using the app to make it fully functional. To reduce both the likelihood and the impact of this risk, we will utilize other sources of alerts, from transit agencies for instance, so we are still able to provide value to our users. We can detect if there are any problems by monitoring usage statistics such as number of active users or alert postings. In the case where this risk does occur, we can attempt to market it on social media and other platforms in order to get some traction and then hopefully there will be enough people submitting alerts to draws other people in too.
 
 #Project Schedule
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Software Requirements Specification | Identify the major features of our app | Everyone | 9/29-9/30, 10/11
-SRS | Design UI diagrams | Daniel | 9/29-9/30, 10/14
-SRS | Write product description | Becky | 10/12-10/14
-SRS | Write process description | Dylan, Nick | 10/13-10/14
-SRS | Develop use cases | Bryce, David | 10/11-10/13
-SRS | Decide what software tools we will use | Everyone | 10/11
-SRS | Pinpoint the major risks | Everyone | 9/29-9/30, 10/14
-SRS | Create website, GitHub repo, and mailing list | Daniel | 10/12
+###Tasks for System Requirements Specification
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+Identify the major features of our app | Everyone | 9/29-9/30, 10/11
+Design UI diagrams | Daniel | 9/29-9/30, 10/14
+Write product description | Becky | 10/12-10/14
+Write process description | Dylan, Nick | 10/13-10/14
+Develop use cases | Bryce, David | 10/11-10/13
+Decide what software tools we will use | Everyone | 10/11
+Pinpoint the major risks | Everyone | 9/29-9/30, 10/14
+Create website, GitHub repo, and mailing list | Daniel | 10/12
 
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Software Design Specification | Define the system architecture | Everyone (Nick and Dylan documented) | 10/18-10/20
-SDS | Assess and develop plans to mitigate the major risks | Everyone (Becky documented) | 10/18-10/21
-SDS | Determine a plan for testing | Dylan, Nick | 10/18-10/20
-SDS | Formulate presentation | Bryce, Daniel, Nick | 10/21
-SDS | Install the software tools we plan to use | Everyone | 10/23
-SDS | Draft a schedule | Becky | 10/21
-SDS | Create UML Class and sequence diagrams, and System Architecture Diagram | David, Bryce, Daniel | 10/18-10/20
+###Tasks for System Design Specification
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+Define the system architecture | Everyone (Nick and Dylan documented) | 10/18-10/20
+Assess and develop plans to mitigate the major risks | Everyone (Becky documented) | 10/18-10/21
+Determine a plan for testing | Dylan, Nick | 10/18-10/20
+Formulate presentation | Bryce, Daniel, Nick | 10/21
+Install the software tools we plan to use | Everyone | 10/23
+Draft a schedule | Becky | 10/21
+Create UML Class and sequence diagrams, and System Architecture Diagram | David, Bryce, Daniel | 10/18-10/20
 
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Zero Feature Release | Create skeletal implementation of our code, including comments | Becky, Bryce, David | ?
-ZFS | Determine build instructions | Nick | ?
-ZFS | Write user documentation | Becky | ?
-ZFS | Write the developer documentation | Bryce, David, Dylan | ?
-ZFS | Build user website | Daniel | ?
-ZFS | Write system/integration tests | Bryce, Dylan, Nick | ?
-ZFS | Build home page for the app | Becky | ?
-ZFS | Set up the Heroku server and Travis | Daniel, Dylan | ?
+###Tasks for Zero Feature Release
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+Create skeletal implementation of our code, including comments | Becky, Bryce, David | ?
+Determine build instructions | Nick | ?
+Write user documentation | Becky | ?
+Write the developer documentation | Bryce, David, Dylan | ?
+Build user website | Daniel | ?
+Write system/integration tests | Bryce, Dylan, Nick | ?
+Build home page for the app | Becky | ?
+Set up the Heroku server and Travis | Daniel, Dylan | ?
 
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Beta Feature Release | ? | ? | ?
+###Tasks for Beta Feature Release
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+? | ? | ?
 
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Feature-Complete Release | ? | ? | ?
+###Tasks for Feature Complete Release
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+? | ? | ?
 
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Release Candidate | ? | ? | ?
+###Tasks for Release Candidate
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+? | ? | ?
 
-Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
-----------|--------------------------------|--------------------------------------|------------------
-Final Release | Maintain SRS Schedule | Becky | 10/23-12/9
+###Tasks for Final Release
+Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
+-------------------------------|--------------------------------------|------------------
+Maintain SRS Schedule | Becky | 10/23-12/9
 
 #Team Structure
 The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist of Becky, Bryce, and Daniel, who will work together on the Android app. David, Daniel, Dylan, and Nick will then make up the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, Bryce, and Dylan performing the integration and functional tests. Each member of the group will additionally perform their own unit testing. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
