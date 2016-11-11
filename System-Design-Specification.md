@@ -71,5 +71,13 @@ Another risk we could potentially face is not finding out the optimal time for d
 
 One last risk would be not getting enough alerts from the users. Our service will rely extensively on crowd sourced alerts and if people aren’t posting enough of them, others won’t want to use our app because of that. This risk probably has a higher chance of occurring because we don’t have a budget for marketing and we will likely rely on word of mouth to get people to use it. And if this risk were to happen, it would have a very high impact, because without any users posting alerts, our app won’t be as useful as we intended. Our estimates for this risk come from the realization that we need a decent amount of people using the app to make it fully functional. To reduce both the likelihood and the impact of this risk, we will utilize other sources of alerts, from transit agencies for instance, so we are still able to provide value to our users. We can detect if there are any problems by monitoring usage statistics such as number of active users or alert postings. In the case where this risk does occur, we can attempt to market it on social media and other platforms in order to get some traction and then hopefully there will be enough people submitting alerts to draws other people in too.
 
-
+#Project Schedule
+Task | Major Milestone | Tasks to Achieve the Milestone | Length of Effort | Depends on Task
+1 | Software Requirements Specification | a) Identify the major features of our app
+b) Design UI diagrams
+c) Develop use cases
+d) Decide what software tools we will use
+e) Draft a schedule for the project
+f) Pinpoint the major risks
+g) Create website, GitHub repo, and mailing list | 1 week | n/a
 
