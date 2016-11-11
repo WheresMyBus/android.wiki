@@ -119,3 +119,48 @@ Release Candidate | ? | ? | ?
 Milestone | Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 ----------|--------------------------------|--------------------------------------|------------------
 Final Release | Maintain SRS Schedule | Becky | 10/23-12/9
+
+#Team Structure
+The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist of Becky, Bryce, and Daniel, who will work together on the Android app. David, Daniel, Dylan, and Nick will then make up the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, Bryce, and Dylan performing the integration and functional tests. Each member of the group will additionally perform their own unit testing. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
+
+#Test Plan
+Unit testing will be performed on each major class to verify conformity to specification. We will use a combination of black and white box testing. For each module black box tests can be written first by a team member not responsible for its implementation, then white box tests by the implementer. We will use Travis for continuous integration.
+
+
+For system tests we intend to use stubs and mocks to focus on interactions between the front end (the Android app) and the back end and between the back end and One Bus Away. These tests will be automated with Appium’s Java packages. Performance tests will check that our application meets the expectations set in our non-functional requirements (e.g. launch speed and time to display alerts after posting) and possibly include some reasonable stress testing. System tests will primarily be the responsibility of members of the testing subgroup described in the SRS, which includes members working on both the front and back ends. 
+
+
+Usability tests will be performed as the application becomes functional from the perspective of a user. Initially the testers will be only our group members, but as the app becomes more complete we will try to include outside users as well. At first these tests can be done on just our own infrastructure, but at some point we will need to ride buses or wait at stops to test some features. This will potentially be difficult because most of our group members do not have Android phones. Some of our group members use the bus system daily to commute to and from the university, so once we start usability testing it should be possible for us to do so almost daily.
+
+
+For all of the basic functionality of our application we expect these tests to be adequate. However it will be almost impossible to test the entire application comprehensively in a real world scenario without a larger user base and well-timed failures of the bus system.
+
+
+As bugs appear they will be added to Github by the team members who discover them. When they are discovered how to reproduce the bug and how its behavior differs from expectations should be logged. If the member suspected of writing the code causing the bug has difficulty fixing the bug, then they will request that another member look for the bug most likely from the testing subgroup.
+
+
+
+
+#Documentation Plan
+In order to help users figure out how to use Where’s My Bus?, we will provide an in-app help section. This will be a FAQ style interface containing detailed instructions on how to utilize the various features of our app. The instructions will include a list of steps which can guide the user through a given use case and additionally may contain images portraying relevant sections of the user interface. The different questions and their accompanying answers can also be grouped together by topic in order to make searching for assistance easier.
+
+#Coding Style Guidelines
+Ruby: https://github.com/bbatsov/ruby-style-guide
+Java: https://google.github.io/styleguide/javaguide.html
+
+There are a few options available to ensure that we follow these style guides. For Ruby there is RuboCop (https://github.com/bbatsov/rubocop). It is a command line program that checks the style of Ruby code based on the guide above. There are also RuboCop plugins available for various text editors and IDEs. Finally, to enforce coding style for Java, we can use the XML code style configuration file provided by Google, in Android Studio. It is likely that these tools do not completely enforce every rule in the above style guides, so additionally, we can review each other’s code to make sure it conforms to the relevant coding style guidelines.
+
+#Design changes and rationale:
+Added a Comment class to allow users to comment about alert and discuss. 
+
+Distinguished between RouteAlert and NeighborhoodAlert, which inherit from an abstract class Alert. This allows users to either submit an alert about one route in particular (flat tires, reroutes) or an alert about a region with many routes (construction, heavy traffic).
+
+Changed Route to only contain the name, number, and id of the route. Information about the list of BusStops and Busses were redundant and could be gathered from other places.
+
+Changed Neighborhood to be defined as a perimeter, a list of points, allowing for more precise information about neighborhood. However, we are not implementing this in beta.
+
+Added RetroFitAPI to handle asynchronous callbacks to our server.
+
+Added VoteConfirmation.java to ensure that the server responded properly 
+
+
