@@ -1,5 +1,10 @@
 Becky Leslie (beleslie), Bryce Martz (bmartz), Daniel Houtsma (dhoutsma), David Li (lidav6), Nicolas Bissiri (nbissiri), and Dylan Whitlow (whitldy)
- 
+
+## Table of Contents
+ - [Product Description](#product-description)
+ - [Alternatives](#alternatives)
+ - [Design Changes and Rationale)(#design-changes-and-rationale)
+
 #Product Description
 
 Anyone who consistently rides King County Metro buses has experienced delays in bus arrival times. An app called OneBusAway mitigates these problems for riders by using bus location data to estimate and report when buses will actually arrive at stops. Yet, when unusual circumstances arise, OneBusAway cannot always provide an accurate estimate of when a bus will arrive. For instance, if a tire on a bus is blown or if the trolley wheel of an electrically-powered bus comes off the overhead cable, OneBusAway may estimate the bus is ten minutes away based on location data and report that arrival time to users. However, given the situation, the bus will not actually move until the trolley wheel is reconnected to the cable or, in the case of the blown tire, the bus will likely not come at all. Without this information, OneBusAway users often become frustrated as they repeatedly check the app and see the bus will reportedly arrive in ten minutes when it actually will not come until much later.
