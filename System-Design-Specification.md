@@ -27,3 +27,4 @@ What follows are several diagrams demonstrating the system architecture.
 
 #UML Class Diagram
 ![UMLClassDiagram](http://i.imgur.com/yjbAeH1.png)
+Larger Version: http://i.imgur.com/yjbAeH1.png
