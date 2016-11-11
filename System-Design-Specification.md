@@ -6,7 +6,7 @@ Dylan Whitlow (whitldy)
 Nick Bissiri (nbissir)
 
 ## Table of Contents
- - [System Architecture](#System Architecture)
+ - [System Architecture](#system-architecture)
  - [Design Patterns](#design-patterns)
  - [Process](#process)
  - [Project Schedule](#project-schedule)
