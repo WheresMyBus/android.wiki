@@ -5,7 +5,16 @@ David Li (lidav6)
 Dylan Whitlow (whitldy)
 Nick Bissiri (nbissir)
 
-
+## Table of Contents
+ - [System Architecture](#System Architecture)
+ - [Design Patterns](#design-patterns)
+ - [Process](#process)
+ - [Project Schedule](#project-schedule)
+ - [Team Structure](#team-structure)
+ - [Test Plan](#test-plan)
+ - [Documentation Plan](#documentation-plan)
+ - [Coding Style Guidelines](#coding-style-guidelines)
+ - [Design Changes and Rationale](#design-changes-and-rationale)
 
 
 #System Architecture
@@ -150,17 +159,16 @@ Java: https://google.github.io/styleguide/javaguide.html
 
 There are a few options available to ensure that we follow these style guides. For Ruby there is RuboCop (https://github.com/bbatsov/rubocop). It is a command line program that checks the style of Ruby code based on the guide above. There are also RuboCop plugins available for various text editors and IDEs. Finally, to enforce coding style for Java, we can use the XML code style configuration file provided by Google, in Android Studio. It is likely that these tools do not completely enforce every rule in the above style guides, so additionally, we can review each other’s code to make sure it conforms to the relevant coding style guidelines.
 
-#Design changes and rationale:
-Added a Comment class to allow users to comment about alert and discuss. 
+#Design Changes and Aationale:
+ - Added a Comment class to allow users to comment about alert and discuss. 
+ - Distinguished between RouteAlert and NeighborhoodAlert, which inherit from an abstract class Alert. This allows users to either submit an alert about one route in particular (flat tires, reroutes) or an alert about a region with many routes (construction, heavy traffic).
 
-Distinguished between RouteAlert and NeighborhoodAlert, which inherit from an abstract class Alert. This allows users to either submit an alert about one route in particular (flat tires, reroutes) or an alert about a region with many routes (construction, heavy traffic).
+ - Changed Route to only contain the name, number, and id of the route. Information about the list of BusStops and Busses were redundant and could be gathered from other places.
 
-Changed Route to only contain the name, number, and id of the route. Information about the list of BusStops and Busses were redundant and could be gathered from other places.
+ - Changed Neighborhood to be defined as a perimeter, a list of points, allowing for more precise information about neighborhood. However, we are not implementing this in beta.
 
-Changed Neighborhood to be defined as a perimeter, a list of points, allowing for more precise information about neighborhood. However, we are not implementing this in beta.
+ - Added RetroFitAPI to handle asynchronous callbacks to our server.
 
-Added RetroFitAPI to handle asynchronous callbacks to our server.
-
-Added VoteConfirmation.java to ensure that the server responded properly 
+ - Added VoteConfirmation.java to ensure that the server responded properly 
 
 
