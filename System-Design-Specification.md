@@ -25,18 +25,18 @@ There are several kinds of data: alerts, busses, bus routes, bus stops, and neig
 
 What follows are several diagrams demonstrating the system architecture.
 
-#UML Class Diagram
+##UML Class Diagram
 ![UMLClassDiagram](http://i.imgur.com/yjbAeH1.png)
 Larger Version: http://i.imgur.com/yjbAeH1.png
 
-#System Architecture Diagram
+##System Architecture Diagram
 ![System Architecture Diagram](http://i.imgur.com/mvv1bTP.png)
 
-#UML Sequence Diagrams
+##UML Sequence Diagrams
 ![UMLClassDiagram](http://i.imgur.com/iaultiu.png)
 ![UMLClassDiagram](http://i.imgur.com/hI63z5y.png)
 
-Design Patterns:
+##Design Patterns:
 Our design above uses the following software design patterns:
 We are using a Model-View-Controller design strategy to build our app as a whole.
 	See UML Class Diagram:
