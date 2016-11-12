@@ -7,6 +7,7 @@ Nick Bissiri (nbissir)
 
 ## Table of Contents
  - [System Architecture](#system-architecture)
+ - [Diagrams](#diagrams)
  - [Design Patterns](#design-patterns)
  - [Process](#process)
  - [Project Schedule](#project-schedule)
@@ -44,6 +45,9 @@ Our database schemas are as follows:
  - RouteAlerts(string userId, string type, string description, string routeId, date created, date updated)
  - Votes(string type, int voteId, string userId, int value, date created, date updated)
 
+[Back to Top](#table-of-contents)
+
+#Diagrams
 What follows are several diagrams demonstrating the system architecture.
 
 ##UML Class Diagram
@@ -61,6 +65,8 @@ In this diagram, the local storage in the app will store the information it rece
 ![UMLClassDiagram](http://i.imgur.com/iaultiu.png)
 ![UMLClassDiagram](http://i.imgur.com/hI63z5y.png)
 
+[Back to Top](#table-of-contents)
+
 ##Design Patterns:
 Our design above uses the following software design patterns:
 We are using a Model-View-Controller design strategy to build our app as a whole.
@@ -77,6 +83,7 @@ We will use the Singleton design for both our controllers, as it would not make 
 Many of the classes of our Model are Wrappers, most notably a Route, which just wraps an int and String.
 	See source code: Route.java, Comment.java
 
+[Back to Top](#table-of-contents)
 
 #Process
 
@@ -95,6 +102,8 @@ Another risk we could potentially face is not finding out the optimal time for d
 
 
 One last risk would be not getting enough alerts from the users. Our service will rely extensively on crowd sourced alerts and if people aren’t posting enough of them, others won’t want to use our app because of that. This risk probably has a higher chance of occurring because we don’t have a budget for marketing and we will likely rely on word of mouth to get people to use it. And if this risk were to happen, it would have a very high impact, because without any users posting alerts, our app won’t be as useful as we intended. Our estimates for this risk come from the realization that we need a decent amount of people using the app to make it fully functional. To reduce both the likelihood and the impact of this risk, we will utilize other sources of alerts, from transit agencies for instance, so we are still able to provide value to our users. We can detect if there are any problems by monitoring usage statistics such as number of active users or alert postings. In the case where this risk does occur, we can attempt to market it on social media and other platforms in order to get some traction and then hopefully there will be enough people submitting alerts to draws other people in too.
+
+[Back to Top](#table-of-contents)
 
 #Project Schedule
 ###Tasks for System Requirements Specification
@@ -165,8 +174,12 @@ Tasks to Achieve the Milestone | Person/People who Completed the task | Length o
 -------------------------------|--------------------------------------|------------------
 Maintain SRS Schedule | Becky | 10/23-12/9
 
+[Back to Top](#table-of-contents)
+
 #Team Structure
 The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist of Becky, Bryce, and Daniel, who will work together on the Android app. David, Daniel, Dylan, and Nick will then make up the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, Bryce, and Dylan performing the integration and functional tests. Each member of the group will additionally perform their own unit testing. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
+
+[Back to Top](#table-of-contents)
 
 #Test Plan
 Unit testing will be performed on each major class to verify conformity to specification. We will use a combination of black and white box testing. For each module black box tests can be written first by a team member not responsible for its implementation, then white box tests by the implementer. We will use Travis for continuous integration. Tests will run on Travis every time a push to the repository occurs.
@@ -184,16 +197,20 @@ For all of the basic functionality of our application we expect these tests to b
 As bugs appear they will be added to Github by the team members who discover them. When they are discovered how to reproduce the bug and how its behavior differs from expectations should be logged. If the member suspected of writing the code causing the bug has difficulty fixing the bug, then they will request that another member look for the bug most likely from the testing subgroup.
 
 
-
+[Back to Top](#table-of-contents)
 
 #Documentation Plan
 In order to help users figure out how to use Where’s My Bus?, we will provide an in-app help section. This will be a FAQ style interface containing detailed instructions on how to utilize the various features of our app. The instructions will include a list of steps which can guide the user through a given use case and additionally may contain images portraying relevant sections of the user interface. The different questions and their accompanying answers can also be grouped together by topic in order to make searching for assistance easier.
+
+[Back to Top](#table-of-contents)
 
 #Coding Style Guidelines
 Ruby: https://github.com/bbatsov/ruby-style-guide
 Java: https://google.github.io/styleguide/javaguide.html
 
 There are a few options available to ensure that we follow these style guides. For Ruby there is RuboCop (https://github.com/bbatsov/rubocop). It is a command line program that checks the style of Ruby code based on the guide above. There are also RuboCop plugins available for various text editors and IDEs. Finally, to enforce coding style for Java, we can use the XML code style configuration file provided by Google, in Android Studio. It is likely that these tools do not completely enforce every rule in the above style guides, so additionally, we can review each other’s code to make sure it conforms to the relevant coding style guidelines.
+
+[Back to Top](#table-of-contents)
 
 #Design Changes and Rationale:
  - Added a Comment class to allow users to comment about alert and discuss. 
@@ -207,4 +224,4 @@ There are a few options available to ensure that we follow these style guides. F
 
  - Added VoteConfirmation.java to ensure that the server responded properly 
 
-
+[Back to Top](#table-of-contents)
