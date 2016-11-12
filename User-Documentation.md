@@ -25,7 +25,7 @@ _Where's My Bus?_ will allow riders to communicate with each other directly, loo
 [Back to Top](#table-of-contents)
 
 # Features
-- Working features as of the Beta Feature Release: View Neighborhoods/Routes from catalogue view, submit an alert to the server.
+- _Working features as of the Beta Feature Release:_ View Neighborhoods/Routes from catalogue view, submit an alert to the server.
 _Where’s My Bus?_ provides several useful features:
 - Two search functions where users can look up a particular bus route or neighborhood by catalog or by a map view
   - A star button for users to star their favorite routes and neighborhoods to access the ones they often visit more quickly
