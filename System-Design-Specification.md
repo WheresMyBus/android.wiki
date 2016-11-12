@@ -146,7 +146,7 @@ Tasks to Achieve the Milestone | Person/People who Completed the task | Length o
 -------------------------------|--------------------------------------|------------------
 Update SDS| Everyone | 11/4-11/11
 Build OBA API, WBM API, product site | Daniel | 10/28-11/4
-Setup splash screen | Daniel, Bryce | 10/28-11/4
+Setup splash screen | Daniel, Becky | 10/28-11/4
 Build main activity screen | Becky | 10/28-11/4
 Build catalog screen | Bryce | 10/28-11/4
 Implement data modules | David | 10/28-11/4
@@ -163,6 +163,7 @@ Update build scripts and instructions | Nick | 11/4-11/11
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
 Build map screens | Becky, Bryce | 11/11-11/18
+Finish all screens | Becky, Bryce, Daniel | 11/11-11/18
 Prepare BFR Demo | Becky, David, Dylan | 11/13-11/15
 Write system tests | Nick, Dylan | 11/11-11/18
 Finish front end modules | David | 11/11-11/18
