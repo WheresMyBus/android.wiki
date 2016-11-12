@@ -1,3 +1,4 @@
+- [Home](Home)
 - [User Documentation](User-Documentation)
   - [About](User-Documentation#about)
   - [Features](User-Documentation#features)
