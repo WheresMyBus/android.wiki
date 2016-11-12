@@ -238,5 +238,7 @@ There are a few options available to ensure that we follow these style guides. F
  
  - Changed Team Dynamics to put more people on the front end team. We realized when working on the BFR that the front end was going to require more work, especially because nobody in our group has much experience with Android Studio
 
+ - Changed the schedule to reflect what we actually did during development of the ZFR and Beta releases.
+
 
 [Back to Top](#table-of-contents)
