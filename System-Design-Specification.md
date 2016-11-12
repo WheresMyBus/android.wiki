@@ -162,17 +162,28 @@ Update build scripts and instructions | Nick | 11/4-11/11
 ###Tasks for Feature Complete Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
-? | ? | ?
+Build map screens | Becky, Bryce | 11/11-11/18
+Prepare BFR Demo | Becky, David, Dylan | 11/13-11/15
+Write system tests | Nick, Dylan | 11/11-11/18
+Finish front end modules | David | 11/11-11/18
+Finish front end unit tests | David, Nick | 11/11-11/18
+Finish back-end unit tests | Nick, Daniel | 11/11-11/18
+Finish  back-end modules | Daniel | 11/11-11/18
 
 ###Tasks for Release Candidate
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
-? | ? | ?
+Code review | Becky, Daniel, David | 11/18-12/2
+Eat food | Everyone | 11/24
+Design user tests | Dylan, Nick, Bryce | 11/18-11/25 
+Run user tests | Everyone | 11/25-12/2
 
 ###Tasks for Final Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
 Maintain SRS Schedule | Becky | 10/23-12/9
+Work on demo | Bryce, Daniel, Nick | 12/2-12/9
+Write post-mortem document | Becky, David, Dylan | 12/2-12/9
 
 [Back to Top](#table-of-contents)
 
