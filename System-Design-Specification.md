@@ -123,14 +123,14 @@ Create UML Class and sequence diagrams, and System Architecture Diagram | David,
 ###Tasks for Zero Feature Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
-Create skeletal implementation of our code, including comments | Becky, Bryce, David | ?
-Determine build instructions | Nick | ?
-Write user documentation | Becky | ?
-Write the developer documentation | Bryce, David, Dylan | ?
-Build user website | Daniel | ?
-Write system/integration tests | Bryce, Dylan, Nick | ?
-Build home page for the app | Becky | ?
-Set up the Heroku server and Travis | Daniel, Dylan | ?
+Create skeletal implementation of our code, including comments | Becky, Bryce, David | 10/21-10/28
+Determine build instructions | Nick | 10/21-10/28
+Write user documentation | Becky | 10/21-10/28
+Write the developer documentation | Bryce, David, Dylan | 10/21-10/28
+Build user website | Daniel | 10/21-10/28
+Write system/integration tests | Bryce, Dylan, Nick | 10/21-10/28
+Build home page for the app | Becky | 10/21-10/28
+Set up the Heroku server and Travis | Daniel, Dylan | 10/21-10/28
 
 ###Tasks for Beta Feature Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
