@@ -55,6 +55,7 @@ To build and test the software locally in a controlled environment, follow the i
 1. From the `android` repository (https://github.com/WheresMyBus/android), build the app by executing `sudo build.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`, for example: `sudo build.sh /home/nbissiri/android-sdk-linux` the result is a file called `app-debug` in `app/build/outputs/apk`
 2. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Hit 'enter' when asked if you want to use custom hardware settings.
 3. In another terminal, install the app onto the running emulator by executing `install_apk.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Allow the emulator a few minutes to start up before executing this command.
+4. To build an apk which runs using a local instance of a heroku server and postgres database, follow steps 1 through 3 using `build_local_server.sh` in place of `build.sh`.
 
 ## Running Android Tests
 1. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`
