@@ -135,7 +135,20 @@ Set up the Heroku server and Travis | Daniel, Dylan | ?
 ###Tasks for Beta Feature Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
-? | ? | ?
+Update SDS| Everyone | 11/4-11/11
+Build OBA API, WBM API, product site | Daniel | 10/28-11/4
+Setup splash screen | Daniel, Bryce | 10/28-11/4
+Build main activity screen | Becky | 10/28-11/4
+Build catalog screen | Bryce | 10/28-11/4
+Implement data modules | David | 10/28-11/4
+Unit test data modules | Nick | 10/28-11/4
+Implement front-end network interface | Dylan | 10/28-11/4
+Unit test data modules | David | 11/4-11/11
+Build submit alert screen | Becky | 11/4-11/11
+Finish catalog screen | Bryce, Becky | 11/4-11/11
+Build alert forum screen | Bryce | 11/4-11/11
+Finish APIs, helping with front end | Daniel | 11/4-11/11
+Update build scripts and instructions | Nick | 11/4-11/11
 
 ###Tasks for Feature Complete Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
