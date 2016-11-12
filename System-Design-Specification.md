@@ -189,7 +189,7 @@ Write post-mortem document | Becky, David, Dylan | 12/2-12/9
 [Back to Top](#table-of-contents)
 
 #Team Structure
-The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist of Becky, Bryce, and Daniel, who will work together on the Android app. David, Daniel, Dylan, and Nick will then make up the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, Bryce, and Dylan performing the integration and functional tests. Each member of the group will additionally perform their own unit testing. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
+The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist of Becky, Bryce, and Daniel, David, Dylan, Nick who will work together on the Android app. Daniel is the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, Bryce, and Dylan performing the integration and unit tests. Each member of the group will additionally perform their own unit testing. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
 
 [Back to Top](#table-of-contents)
 
@@ -235,5 +235,8 @@ There are a few options available to ensure that we follow these style guides. F
  - Added RetroFitAPI to handle asynchronous callbacks to our server.
 
  - Added VoteConfirmation.java to ensure that the server responded properly 
+ 
+ - Changed Team Dynamics to put more people on the front end team. We realized when working on the BFR that the front end was going to require more work, especially because nobody in our group has much experience with Android Studio
+
 
 [Back to Top](#table-of-contents)
