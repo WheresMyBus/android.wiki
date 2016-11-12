@@ -69,7 +69,7 @@ To build and test the software locally in a controlled environment, follow the i
 Add heroku to your PATH by executing `PATH=/usr/local/heroku/bin:$PATH`
 
 ## Building and Running the API
-Ruby scripts are converted into binary files at runtime, so no build step is necessary. From the `api` repository (https://github.com/WheresMyBus/api) run the Rails server by executing the command `rails server`.
+Ruby scripts are converted into binary files at runtime, so no build step is necessary. From the `api` repository (https://github.com/WheresMyBus/api) run the Rails server by executing the command `heroku local`.
 
 ## Testing the API and onebusaway Libraries
 To run either test suite, execute the command `rake` from the corresponding repositories.
