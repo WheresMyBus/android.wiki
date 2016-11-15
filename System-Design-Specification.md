@@ -240,5 +240,7 @@ There are a few options available to ensure that we follow these style guides. F
 
  - Changed the schedule to reflect what we actually did during development of the ZFR and Beta releases.
 
+ - Minor details to the AlertSequenceDiagram - updated method calls and class names
+
 
 [Back to Top](#table-of-contents)
