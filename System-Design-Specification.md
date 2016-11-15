@@ -62,8 +62,8 @@ In our diagram, the lines between views and controllers represent the fact that 
 In this diagram, the local storage in the app will store the information it receives from the server about bus stops, routes, and alerts.
 
 ##UML Sequence Diagrams
-![UMLClassDiagram](http://imgur.com/dr1xmdV.png)
-![UMLClassDiagram](http://i.imgur.com/hI63z5y.png)
+![AlertCreateDisplaySequenceDiagram](http://imgur.com/dr1xmdV.png)
+![BusLocationsSequenceDiagram](http://i.imgur.com/hI63z5y.png)
 
 [Back to Top](#table-of-contents)
 
