@@ -51,8 +51,8 @@ Our database schemas are as follows:
 What follows are several diagrams demonstrating the system architecture.
 
 ##UML Class Diagram
-![UMLClassDiagram](http://i.imgur.com/yjbAeH1.png)
-Larger Version: http://i.imgur.com/yjbAeH1.png
+![UMLClassDiagram](http://imgur.com/ZyHI0Yr.png)
+Larger Version: http://imgur.com/ZyHI0Yr.png
 
 In our diagram, the lines between views and controllers represent the fact that the views will have an instance of the controller and use the controller to request data from our server. See Design Patterns for distinctions between frontend/backend.
 
@@ -242,5 +242,12 @@ There are a few options available to ensure that we follow these style guides. F
 
  - Minor details to the AlertSequenceDiagram - updated method calls and class names
 
+### Changes in Feature Complete Release
+ 
+ - Changes to Bus: removed id, Route because they were unnecessary. Changed coordinate pair to separate doubles for serialization. Added direction of which way the bus was running.
+ 
+ - Changes to upvote(), downvote() in Alert and Comment to take a parameter Callback, and have it call the server to upvote the post server side. We decided on this because there was no point just upvoting on the user's side without changing anything on the server side.
+
+ - Updated Class diagram with updated names of views
 
 [Back to Top](#table-of-contents)
