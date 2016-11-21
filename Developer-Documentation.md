@@ -40,15 +40,16 @@ To build and test the software locally in a controlled environment, follow the i
 2. Unzip the tools at a location of your choice by copying the zipped files to the chosen parent directory and running the command: `tar xvf [ZIPPED_FILENAME]`, make note of the path to the unzipped directory called `android-sdk-linux`.
 3. From the directory `android-sdk-linux/tools` run the command `android` to start up the Android SDK package manager. 
 4. Select the following packages:
-  - Tools 
+  - From "Tools" 
     - Android SDK Tools
     - Android SDK Platform-tools
     - Android SDK Build-tools (revision 25)
-  - Android 7.0 (API 24)
+  - From "Android 7.0 (API 24)"
     - SDK Platform
     - ARM EABIv7a System Image
-  - Extras
+  - From "Extras"
     - Android Support Repository
+    - Google Repository
 5. Click 'Install packages', accept all licenses and click 'Install', allow several minutes for the process to complete.
 
 ## Building and Running the Android App
