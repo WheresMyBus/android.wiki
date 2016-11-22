@@ -122,3 +122,8 @@ Feature Complete Release statistics for unit tests:
 ![Coverage](http://i.imgur.com/ngRQLaG.png)
 
 Note: Coverage numbers are slightly lower in Alert, Comment, RouteAlert, and Neighborhood Alert because they contain methods that transmit data to the server via upvote(), downvote(), getComments(), and unvote(), and are not tested in these unit tests
+
+# Back End Test Coverage:
+for the api resository: https://htmlpreview.github.io/?https://github.com/WheresMyBus/api/blob/master/coverage/index.html#_AllFiles
+
+for the onebusaway repository: https://htmlpreview.github.io/?https://github.com/WheresMyBus/onebusaway/blob/master/coverage/index.html#_AllFiles
