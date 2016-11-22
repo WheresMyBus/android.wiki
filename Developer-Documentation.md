@@ -119,6 +119,6 @@ Android Studio runs IntelliJ IDEA, which has documentation about how to run test
 
 Feature Complete Release statistics for unit tests: 
 
-![Coverage](http://i.imgur.com/ngRLaG.png)
+![Coverage](http://i.imgur.com/ngRQLaG.png)
 
 Note: Coverage numbers are slightly lower in Alert, Comment, RouteAlert, and Neighborhood Alert because they contain methods that transmit data to the server via upvote(), downvote(), getComments(), and unvote(), and are not tested in these unit tests
