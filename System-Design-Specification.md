@@ -172,7 +172,7 @@ Finish front end unit tests | David, Nick | 11/11-11/21
 Finish back-end unit tests | Nick, Daniel | 11/11-11/21
 Finish  back-end modules | Daniel | 11/11-11/21
 Update SDS and SRS | David, Bryce | 11/11-11/21
-Document Test Coverage | David | 11/11-11/21
+Document and Improve Test Coverage | David | 11/11-11/21
 
 ###Tasks for Release Candidate
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
