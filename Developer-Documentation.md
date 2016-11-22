@@ -115,11 +115,10 @@ Many of the classes of our Model are Wrappers, most notably a Route, which just 
 
 # Unit Test Coverage:
 
-Android Studio runs IntelliJ IDEA, which has documentation about how to run tests with coverage here: 
+Android Studio runs IntelliJ IDEA, which has documentation about how to run tests with coverage here: https://www.jetbrains.com/help/idea/2016.1/code-coverage.html
 
-https://www.jetbrains.com/help/idea/2016.1/code-coverage.html
+Feature Complete Release statistics for unit tests: 
 
-Feature Complete Release statistics: 
+![Coverage](http://i.imgur.com/ngRLaG.png)
 
-[Imgur](http://i.imgur.com/ngRLaG.png)
-
+Note: Coverage numbers are slightly lower in Alert, Comment, RouteAlert, and Neighborhood Alert because they contain methods that transmit data to the server via upvote(), downvote(), getComments(), and unvote(), and are not tested in these unit tests
