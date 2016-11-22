@@ -112,3 +112,14 @@ Many of the classes of our Model are Wrappers, most notably a Route, which just 
 	See source code: Route.java, Comment.java
 
 [Back to Top](#table-of-contents)
+
+# Unit Test Coverage:
+
+Android Studio runs IntelliJ IDEA, which has documentation about how to run tests with coverage here: 
+
+https://www.jetbrains.com/help/idea/2016.1/code-coverage.html
+
+Feature Complete Release statistics: 
+
+[Imgur](http://i.imgur.com/ngRLaG.png)
+
