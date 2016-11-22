@@ -162,14 +162,17 @@ Update build scripts and instructions | Nick | 11/4-11/11
 ###Tasks for Feature Complete Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
-Build map screens | Becky, Bryce | 11/11-11/21
+Build map screens | Becky, Daniel | 11/11-11/21
 Finish all screens | Becky, Bryce, Daniel | 11/11-11/21
+Add Navigation Menu | Bryce | 11/11-11/21
 Prepare BFR Demo | Becky, David, Dylan | 11/13-11/15
 Write system tests | Nick, Dylan | 11/11-11/21
 Finish front end modules | David | 11/11-11/21
 Finish front end unit tests | David, Nick | 11/11-11/21
 Finish back-end unit tests | Nick, Daniel | 11/11-11/21
 Finish  back-end modules | Daniel | 11/11-11/21
+Update SDS and SRS | David, Bryce | 11/11-11/21
+Document Test Coverage | David | 11/11-11/21
 
 ###Tasks for Release Candidate
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
