@@ -26,20 +26,15 @@ _Where's My Bus?_ will allow riders to communicate with each other directly, loo
 
 # Features
 _Where’s My Bus?_ provides several useful features:
-- **Additional features as of the Feature Complete Release:** Favorites star working, view by favorites only working, added map view and bus locations, clicking on a route or neighborhood properly displays alerts, upvoting/downvoting working, submit and view comments for an alert working.
+- **Additional features as of the Feature Complete Release:** Favorites star working, view by favorites only working, added map view and bus locations, clicking on a route or neighborhood properly displays alerts, upvoting/downvoting working, submit and view comments for an alert working, help button working, map view of buses per route working, map view of bus stops (for finding bus routes) working.
 - **Working features as of the Beta Feature Release:** View Neighborhoods/Routes from catalogue view, submit an alert to the server.
-- Two search functions where users can look up a particular bus route or neighborhood by catalog or by a map view
+- Two search functions where users can look up a particular bus route or neighborhood by catalog or by a map view (only routes by map view)
   - A star button for users to star their favorite routes and neighborhoods to access the ones they often visit more quickly
 - Forums for users to submit and view information about problems that affect specific bus routes or neighborhoods in King County through which buses travel
   - A thumbs-up button for users to give an alert a positive rating if they found it helpful or a thumbs-down button to give it a negative rating if they feel it was spam
   - A comments section for each alert where other users can respond
 - An option for users to view the current locations of buses from a particular route on a map
 - A help button for users to learn how to use the major features of our app and where to find the buttons for these features
-
-In the future, we also plan to implement the following features:
-- Alerts posted on the forums described above that have been collected automatically from King County Metro’s website to provide firsthand knowledge of problems with their buses
-- Maps of bus reroutes to inform users where their buses will travel during construction, major sporting events, and other circumstances
-- Identification of specific buses from a given route that are currently experiencing issues to provide more information about the potential source of delays
 
 [Back to Top](#table-of-contents)
 
