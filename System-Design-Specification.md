@@ -172,7 +172,7 @@ Finish front end unit tests | David, Nick | 11/11-11/21
 Finish back-end unit tests | Nick, Daniel | 11/11-11/21
 Finish  back-end modules | Daniel | 11/11-11/21
 Saving and restoring user data | Nick | 11/11-11/21
-Update SDS and SRS | David, Bryce | 11/11-11/21
+Update SDS | David, Bryce | 11/11-11/21
 Document and improve test coverage | David | 11/11-11/21
 
 ###Tasks for Release Candidate
