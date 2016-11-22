@@ -6,6 +6,7 @@
 - [How to Release](#how-to-release)
 - [Bug Tracking](#bug-tracking)
 - [Design Patterns] (#design-patterns)
+- [Test Coverage] (#back-end-test-coverage)
 
 # How to Obtain
 
