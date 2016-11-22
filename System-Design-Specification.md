@@ -212,7 +212,7 @@ As bugs appear they will be added to Github by the team members who discover the
 [Back to Top](#table-of-contents)
 
 #Documentation Plan
-In order to help users figure out how to use Where’s My Bus?, we will provide an in-app help section. This will be a FAQ style interface containing detailed instructions on how to utilize the various features of our app. The instructions will include a list of steps which can guide the user through a given use case and additionally may contain images portraying relevant sections of the user interface. The different questions and their accompanying answers can also be grouped together by topic in order to make searching for assistance easier.
+In order to help users figure out how to use Where’s My Bus?, we will provide a help button on the navigation menu of the app. This button sends the user to the user documentation found on our website, where they can find information on how to use our app.
 
 [Back to Top](#table-of-contents)
 
@@ -249,5 +249,7 @@ There are a few options available to ensure that we follow these style guides. F
  - Changes to upvote(), downvote() in Alert and Comment to take a parameter Callback, and have it call the server to upvote the post server side. We decided on this because there was no point just upvoting on the user's side without changing anything on the server side.
 
  - Updated Class diagram with updated names of views
+
+ - Changed the help button in the app to send the user to our user documentation, where instructions on how to use our app are already available. This is instead of the initial idea of including a FAQ section in our app, which would have contained the same information.
 
 [Back to Top](#table-of-contents)
