@@ -45,7 +45,7 @@ To build and test the software locally in a controlled environment, follow the i
     - Android SDK Tools
     - Android SDK Platform-tools
     - Android SDK Build-tools (revision 25)
-  - From "Android 7.0 (API 24)":
+  - From "Android 7.0 (API 21)":
     - SDK Platform
     - ARM EABIv7a System Image
   - From "Extras":
