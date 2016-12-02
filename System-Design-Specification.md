@@ -254,4 +254,10 @@ There are a few options available to ensure that we follow these style guides. F
 
  - Removed a paragraph in the risk assessment concerning a stretch feature we have chosen not to implement (automatically generated alerts) because we are no longer implementing it.
 
+### Design Changes in Release Candidate
+
+ - Added unvote() methods in Alert and Comment, allowing users to undo their vote by clicking on the thumbs up/down again.
+
+ - Added and removed certain fields/methods from objects as some were unnecessary/necessary. Most notably, we removed perimeter from Neighborhood, because we decided not to implement this feature. See UML Class Diagram.
+
 [Back to Top](#table-of-contents)
