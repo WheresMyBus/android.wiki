@@ -51,8 +51,8 @@ Our database schemas are as follows:
 What follows are several diagrams demonstrating the system architecture.
 
 ##UML Class Diagram
-![UMLClassDiagram](http://imgur.com/ZyHI0Yr.png)
-Larger Version: http://imgur.com/ZyHI0Yr.png
+![UMLClassDiagram](http://imgur.com/A7jn6N5.png)
+Larger Version: http://imgur.com/A7jn6N5.png
 
 In our diagram, the lines between views and controllers represent the fact that the views will have an instance of the controller and use the controller to request data from our server. See Design Patterns for distinctions between frontend/backend.
 
