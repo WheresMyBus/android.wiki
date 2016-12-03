@@ -61,7 +61,7 @@ To build and test the software locally in a controlled environment, follow the i
 2. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Hit 'enter' when asked if you want to use custom hardware settings.
 3. In another terminal, install the app onto the running emulator by executing `install_apk.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Allow the emulator a few minutes to start up before executing this command.
 
-_**NOTE:**_ Running the app from the virtual machine will not allow you to access the map feature. The best way to run and test the app is from Android Studio with an emulator device using version 21 of Android with google play enabled.
+_**NOTE:**_ Running the app from the virtual machine will not allow you to access the map feature. Unfortunately, there are no emulator devices that can run on the Linux VM that fully support the google maps API. The best way to run and test the app is from Android Studio with an emulator device using version 21 of Android with google play enabled.
 
 ## Running Android Tests
 1. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`
