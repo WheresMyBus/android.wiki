@@ -49,10 +49,11 @@ To build and test the software locally in a controlled environment, follow the i
     - SDK Platform
   - From "Android 5.0.1 (API 21)":
     - SDK Platform
-    - ARM EABI v7a System Image
+    - Google Play ARM EABI v7a System Image
   - From "Extras":
     - Android Support Repository
     - Google Repository
+    - Google Play Services
 5. Click 'Install packages', accept all licenses and click 'Install', allow several minutes for the process to complete.
 
 ## Building and Running the Android App
