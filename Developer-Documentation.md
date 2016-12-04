@@ -61,7 +61,17 @@ To build and test the software locally in a controlled environment, follow the i
 2. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Hit 'enter' when asked if you want to use custom hardware settings.
 3. In another terminal, install the app onto the running emulator by executing `install_apk.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`. Allow the emulator a few minutes to start up before executing this command.
 
-_**NOTE:**_ Running the app from the virtual machine will not allow you to access the map feature. Unfortunately, there are no emulator devices that can run on the Linux VM that fully support the google maps API. The best way to run and test the app is from Android Studio with an emulator device using version 21 of Android with google play enabled.
+_**NOTE:**_ Running the app from the virtual machine will not allow you to access the map feature. This is because there are no emulator devices that can run on the Linux VM that fully support the google maps API. The best way to run and test the app is from Android Studio with an emulator device using version 21 of Android with google play enabled. To test the maps feature in Android Studio follow the instructions below.
+
+## Building and Running the Android App from Android Studio
+1. Download and install Android Studio if you haven't already.
+2. Clone this repository and open the project.
+3. Follow [this link](https://console.developers.google.com/)
+4. Click 'Library' from the left and then Google Maps Android API from the center.
+5. Click 'Enable' at the top.
+6. Click credentials from the left, then Create credentials. Select API key.
+7. Copy the generated key and paste into the file app/res/values/google_maps_api.xml from within Android Studio
+8. Save the file, and install any dependencies detected by Android Studio before running the app with the play button in the top menu.
 
 ## Running Android Tests
 1. Run the Android emulator by executing `run_emulator.sh [ABSOLUTE_PATH_TO_ANDROID_SDK]`
