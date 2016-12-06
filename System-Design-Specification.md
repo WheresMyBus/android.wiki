@@ -175,16 +175,17 @@ Document and improve test coverage | David | 11/11-11/21
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
 Code review | Becky, Daniel, David | 11/18-12/2
+Fix Bugs | Becky, Daniel, Bryce, Nick | 11/18-12/2
 Eat food | Everyone | 11/24
-Design user tests | Dylan, Nick, Bryce | 11/18-11/25 
+Design user tests | Dylan, Nick | 11/18-11/25 
 Run user tests | Everyone | 11/25-12/2
 
 ###Tasks for Final Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
 Maintain SRS Schedule | Becky | 10/23-12/9
-Work on demo | Bryce, Daniel, Nick | 12/2-12/9
-Write post-mortem document | Becky, David, Dylan | 12/2-12/9
+Work on demo | Becky, Daniel, Nick | 12/2-12/9
+Write post-mortem document | Bryce, David, Dylan | 12/2-12/9
 
 [Back to Top](#table-of-contents)
 
