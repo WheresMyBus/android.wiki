@@ -151,7 +151,7 @@ Implement front-end network interface | Dylan | 10/28-11/4
 Unit test data modules | David | 11/4-11/11
 Build submit alert screen | Becky | 11/4-11/11
 Finish catalog screen | Bryce, Becky | 11/4-11/11
-Build alert forum screen | Bryce | 11/4-11/11
+Build alert forum screen | Bryce, Becky | 11/4-11/11
 Finish APIs, helping with front end | Daniel | 11/4-11/11
 Update build scripts and instructions | Nick | 11/4-11/11
 
@@ -163,34 +163,33 @@ Finish all screens | Becky, Bryce, Daniel | 11/11-11/21
 Add navigation menu | Bryce | 11/11-11/21
 Prepare BFR Demo | Becky, David, Dylan | 11/13-11/15
 Write system tests | Nick, Dylan | 11/11-11/21
-Finish front end modules | David | 11/11-11/21
+Finish front end modules | Becky, Bryce, Daniel, David, Dylan | 11/11-11/21
 Finish front end unit tests | David, Nick | 11/11-11/21
 Finish back-end unit tests | Nick, Daniel | 11/11-11/21
 Finish  back-end modules | Daniel | 11/11-11/21
 Saving and restoring user data | Nick | 11/11-11/21
-Update SDS | David, Bryce | 11/11-11/21
+Update SDS | David, Bryce | 11/21
 Document and improve test coverage | David | 11/11-11/21
 
 ###Tasks for Release Candidate
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
-Code review | Becky, Daniel, David | 11/18-12/2
+Code review | Daniel, David, Dylan, Nick | 11/18-12/2
 Fix Bugs | Becky, Daniel, Bryce, Nick | 11/18-12/2
 Eat food | Everyone | 11/24
-Design user tests | Dylan, Nick | 11/18-11/25 
-Run user tests | Everyone | 11/25-12/2
+Run user tests | Bryce, David | 11/30-12/2
 
 ###Tasks for Final Release
 Tasks to Achieve the Milestone | Person/People who Completed the task | Length of Effort
 -------------------------------|--------------------------------------|------------------
 Maintain SRS Schedule | Becky | 10/23-12/9
-Work on demo | Becky, Daniel, Nick | 12/2-12/9
-Write post-mortem document | Bryce, David, Dylan | 12/2-12/9
+Work on demo | Becky, Daniel, Nick | 12/6-12/9
+Write post-mortem document | Bryce, David, Dylan | 12/6
 
 [Back to Top](#table-of-contents)
 
 #Team Structure
-The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist firstly of Becky, Bryce, with assistance from Daniel, David, Dylan, Nick who will work together on the Android app. Daniel is the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, Bryce, and Dylan performing the integration and unit tests. Each member of the group will additionally perform their own unit testing. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
+The project manager of our group is Becky, and she will have the responsibility of making sure we are on schedule. Additionally, she will split the tasks for each milestone among the members of our group. Design decisions will be made through group discussion and a voting process. If a vote results in a tie, we defer to the project manager who will then make the final decision. The front-end team will consist firstly of Becky and Bryce with assistance from Daniel and Nick. Daniel is the back-end team and will develop the API as well as the integration with OneBusAway. Finally, we will have a testing team with Nick, David, and Dylan performing the integration and unit tests. Our group has been meeting twice a week, from 8:30am to 10:30am on Tuesday and Thursday. We will also schedule meetings in addition to those times when necessary. Lastly, we have been using Discord for text and voice chat when working apart from each other.
 
 [Back to Top](#table-of-contents)
 
